@@ -1,0 +1,16 @@
+# Build folders
+bin/
+obj/
+Debug/
+Release/
+x86/
+
+# Database and captured photos
+VisitorDB.db
+VisitorPhotos/
+
+# User settings and VS cache
+*.user
+*.suo
+.vs/
+*.log
